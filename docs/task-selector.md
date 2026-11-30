@@ -45,4 +45,4 @@ The visual director can use Terra to inspect source images and review the finish
 
 An ordinary Chat session may not offer these model choices or real subagents. Use the [product guide](product-surfaces.md) before following the installation instructions.
 
-The model families and image options were checked on 20 November 2026. [OpenAI model selection](https://developers.openai.com/api/docs/guides/model-selection) · [OpenAI image generation](https://developers.openai.com/api/docs/guides/image-generation)
+The model families and image options were checked on 30 November 2026. [OpenAI model selection](https://developers.openai.com/api/docs/guides/model-selection) · [OpenAI image generation](https://developers.openai.com/api/docs/guides/image-generation)

@@ -50,7 +50,7 @@ After choosing a direction, name the precise edit: “Move the making station ri
 
 ## Explicit API selection
 
-These examples were checked against the API documentation on **20 November 2026**. Running either makes a billed request. Use a current OpenAI Python SDK, an API project with the required model access and an `OPENAI_API_KEY` environment variable. [Generation guide](https://developers.openai.com/api/docs/guides/image-generation)
+These examples were checked against the API documentation on **30 November 2026**. Running either makes a billed request. Use a current OpenAI Python SDK, an API project with the required model access and an `OPENAI_API_KEY` environment variable. [Generation guide](https://developers.openai.com/api/docs/guides/image-generation)
 
 For a single image, select the 2.6 model directly with the Image API.
 

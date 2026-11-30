@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 errors = []
 links = 0
 # Explicit IDs and API effort support checked against official model pages,
-# 2026-11-20. Keep this independent of role-map.json so matching bad settings fail.
+# 2026-11-30. Keep this independent of role-map.json so matching bad settings fail.
 model_efforts = {
     'gpt-6.2-astra': {'low', 'medium', 'high', 'xhigh', 'max'},
     'gpt-6.2-sol': {'low', 'medium', 'high', 'xhigh', 'max'},

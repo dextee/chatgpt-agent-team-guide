@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Local Codex setup](../SETUP.md)
 
-You can use the briefs in ordinary **Chat**, delegate hosted work in **ChatGPT Work**, or install the nine named roles in **local Codex**. API developers can also build their own routing. The controls below were checked on **2026-11-20**.
+You can use the briefs in ordinary **Chat**, delegate hosted work in **ChatGPT Work**, or install the nine named roles in **local Codex**. API developers can also build their own routing. The controls below were checked on **2026-11-30**.
 
 | Surface | Where to start | How to check what ran |
 |---|---|---|
@@ -44,3 +44,7 @@ For an enforced read-only review, select read-only permissions for the **parent 
 Use the **Responses API multi-agent beta** when independent children can share the root request's model and tools. The documented list includes GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Sol and the GPT-5.6 models. Enable `multi_agent.enabled` and use the documented beta opt-in for your SDK or HTTP client. Inspect the resulting activity to see which tasks the model delegated. [Responses API multi-agent guide](https://developers.openai.com/api/docs/guides/responses-multi-agent)
 
 Use the **Agents SDK** when each job requires an explicit model, for example Luna for intake and Astra for complex decisions. Configure each agent in application code and supply its tools there. This repository supplies prompts, routing data and local Codex profiles. Running an API service requires an application and API access. [SDK model configuration](https://developers.openai.com/api/docs/guides/agents/models)
+
+For a native multi-agent HTTP request, the beta SDK uses `client.beta.responses.create`, `betas=["responses_multi_agent=v1"]` and `multi_agent={"enabled": True}` in Python. With raw HTTP, send the `OpenAI-Beta: responses_multi_agent=v1` header and set `multi_agent.enabled` in the JSON body. If children call your functions, your application must execute the calls and return their outputs. OpenAI's HTTP and WebSocket examples show how to carry the agent history across turns. [Beta quickstart and tool handling](https://developers.openai.com/api/docs/guides/responses-multi-agent)
+
+When comparing two routing choices, record each model ID, effort and run date. The API alias `chat-latest` moved to a new snapshot on 24 November. A later run using that alias can therefore test a different model. [API changelog](https://developers.openai.com/api/docs/changelog)

@@ -1,6 +1,8 @@
 # ChatGPT Agent Team Guide
 
-A practical guide to choosing a model, dividing work among agents and checking what they return. Start with **GPT-6.2 Sol** for everyday work. Try **GPT-6 Luna** for repeatable tasks, **GPT-6.1 Terra** for visual inspection and **GPT-6.2 Astra** for complex decisions.
+Learn to give a GPT agent a job, decide what a person should review, and check the result. The guide includes nine local Codex roles and twelve workflows you can adapt.
+
+**Which support tickets would you send to a human?** One customer wants a password reset. Another cannot sign in before today's appointment. Both belong in the access queue. Only one needs a person under the sample policy. Make your calls on eight short tickets, then open the answer key. You can play directly on GitHub. **[Try the eight-ticket challenge →](examples/support-triage/challenge.md)**
 
 | What do you want to do? | Start here |
 |---|---|
@@ -11,7 +13,7 @@ A practical guide to choosing a model, dividing work among agents and checking w
 
 <p align="center"><img src="assets/images/guide-team-hero.png" alt="A lead gathers evidence from separate research, making and review worktables" width="1000"></p>
 
-An independent guide maintained by Dexter Ng at VYR. Product guidance reviewed on **20 November 2026**. Task assignments are the guide's recommendations. [Official sources](SOURCES.md) · [About the maintainer](WORK_WITH_VYR.md)
+An independent guide maintained by Dexter Ng at VYR. Product guidance reviewed on **30 November 2026**. Task assignments are the guide's recommendations. [What changed](AUDIT.md#30-november-2026) · [Official sources](SOURCES.md) · [About the maintainer](WORK_WITH_VYR.md)
 
 ## Understand the team in 60 seconds
 

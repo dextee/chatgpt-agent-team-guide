@@ -4,7 +4,7 @@
 
 The installer adds nine named roles to your local Codex app, CLI or IDE setup. ChatGPT Work on the web can delegate hosted tasks directly when your account has access. In regular Chat, use the guide's briefs and review prompts. [Subagents by client](https://learn.chatgpt.com/docs/agent-configuration/subagents)
 
-Checked **2026-11-20**. This edition uses GPT-6.2 Sol for the lead and four specialists, GPT-6.2 Astra for the architect and auditor, GPT-6.1 Terra for the visual director, and GPT-6 Luna for the explorer and mechanical worker. The lead is the parent session. The other nine roles are the files installed below. [Models and migration](docs/models-and-effort.md)
+Checked **2026-11-30**. This edition uses GPT-6.2 Sol for the lead and four specialists, GPT-6.2 Astra for the architect and auditor, GPT-6.1 Terra for the visual director, and GPT-6 Luna for the explorer and mechanical worker. The lead is the parent session. The other nine roles are the files installed below. [Models and migration](docs/models-and-effort.md)
 
 ## 1. Check prerequisites
 
@@ -74,6 +74,10 @@ finish. Return the file references it checked and any commands it found.
 
 Inspect the child thread through the app's activity or `/subagents` in the CLI. Confirm that the request produced a separate thread and that its references exist. If the client reports an unknown role or model, check the printed destination, project trust, client version and model picker. A successful file copy verifies installation only. [OpenAI subagent controls](https://learn.chatgpt.com/docs/agent-configuration/subagents)
 
+On CLI **0.172.0**, you can reopen a nested agent from its thread link in a transcript or search result. In the agent command center, use `Shift+Up` or `Shift+Down` to move between task groups. Open the worker's return, follow its cited path in your project and check that the evidence supports the lead's conclusion. The **0.166.0** requirement above concerns access to the GPT-6.2 models. [24 November CLI changes](https://learn.chatgpt.com/docs/changelog) · [Thread-link implementation](https://github.com/openai/codex/pull/62332)
+
+Once the roles appear, try the two-agent review prompt with the sample policy and tickets. The answer key lets you check a handoff without connecting a live support system. [Run the support-desk exercise](examples/support-triage/challenge.md#give-the-same-exercise-to-an-agent-team)
+
 ## 4. Optional team defaults
 
 Review [config/codex.example.toml](config/codex.example.toml) and merge only the settings you want into your configuration. The example limits concurrently open child threads to three, excluding the primary session. Choose a lower cap when jobs compete for the same files. [OpenAI subagent settings](https://learn.chatgpt.com/docs/agent-configuration/subagents)
@@ -83,6 +87,13 @@ Review [config/codex.example.toml](config/codex.example.toml) and merge only the
 These profiles set both `model` and `model_reasoning_effort`. A value in a custom role file takes precedence over the value resolved from the spawn request, then the corresponding `[agents]` default, then the parent. To change a role, edit its two fields, start a fresh session and run a familiar acceptance check. [Custom agent configuration](https://learn.chatgpt.com/docs/agent-configuration/subagents)
 
 **Permissions come from the parent session.** A role can request an inspection without edits in its instructions. For an enforced filesystem restriction, run that review under a read-only parent. A custom role cannot set its own sandbox, approval policy, provider or MCP servers. Review tools that can make external changes under their own permissions. [Subagent permissions](https://learn.chatgpt.com/docs/agent-configuration/subagents#approvals-and-sandbox-controls)
+
+For a reviewer that only works with repository files, you can disable connected apps in **that reviewer's** installed TOML. Add the following table at the end of the file, or add the key to its existing `[features]` table. This narrows the child's available capabilities. The parent still sets the filesystem sandbox and approval policy. [Custom agent file schema](https://learn.chatgpt.com/docs/agent-configuration/subagents#custom-agent-file-schema)
+
+```toml
+[features]
+apps = false
+```
 
 ## Rollback
 

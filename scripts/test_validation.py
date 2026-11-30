@@ -3,6 +3,7 @@ from pathlib import Path
 import hashlib
 import json
 import os
+import re
 import shutil
 import struct
 import subprocess
@@ -42,6 +43,22 @@ class PublishedCostChecks(unittest.TestCase):
         luna = next(line for line in self.models.splitlines() if line.startswith('| [`gpt-6-luna`]'))
         changed = self.models.replace(luna, luna.replace('$0.10 /', '$999.00 /') + '\n' + luna)
         self.assertTrue(any('unique model-rate rows' in e for e in check_cost_tables(self.example, changed)))
+
+
+class ChallengeChecks(unittest.TestCase):
+    def test_public_question_and_key_match_original_fixture(self):
+        directory = ROOT / 'examples/support-triage'
+        question, key = (directory / 'challenge.md').read_text(encoding='utf-8').split('<details>')
+        tickets = json.loads((directory / 'input.json').read_text(encoding='utf-8'))['tickets']
+        expected = json.loads((directory / 'expected.json').read_text(encoding='utf-8'))['expectations']
+
+        def ticket_rows(markdown):
+            return [[cell.strip() for cell in line.strip('|').split('|')]
+                    for line in markdown.splitlines() if re.match(r'^\| T\d+ \|', line)]
+
+        self.assertEqual(ticket_rows(question), [[t['id'], t['priority'], t['message']] for t in tickets])
+        self.assertEqual([row[:3] for row in ticket_rows(key)],
+                         [[e['id'], e['category'], 'Yes' if e['human_review'] else 'No'] for e in expected])
 
 
 class RepositoryInvariantChecks(unittest.TestCase):

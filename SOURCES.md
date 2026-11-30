@@ -2,7 +2,7 @@
 
 [Home](README.md)
 
-**Product facts checked on 2026-11-20.** The sources below support the product, configuration and API claims. The nine roles, their effort settings and the routes for the 24 tasks are this guide's recommendations. Evaluate those choices against the acceptance checks for your own work.
+**Product facts checked on 2026-11-30.** The sources below support the product, configuration and API claims. The nine roles, their effort settings and the routes for the 24 tasks are this guide's recommendations. Evaluate those choices against the acceptance checks for your own work.
 
 ## Models, access and cost
 
@@ -24,6 +24,9 @@
 
 | Source | What to verify |
 |---|---|
+| [ChatGPT and Codex changelog](https://learn.chatgpt.com/docs/changelog) | CLI 0.172.0 on 24 November, including navigation to nested agent threads |
+| [API changelog](https://developers.openai.com/api/docs/changelog) | 24 November change to the moving `chat-latest` alias |
+| [Background mode](https://developers.openai.com/api/docs/guides/background) | Eligible models, Standard service tier, token discounts and scope of the initial response target |
 | [Subagents by client](https://learn.chatgpt.com/docs/agent-configuration/subagents) | Hosted Work delegation, local TOML discovery and precedence, `/subagents`, concurrency and inheritance of parent permissions |
 | [Configuration basics](https://learn.chatgpt.com/docs/config-file/config-basic) | Trusted project `.codex/` layers and precedence of configuration files |
 | [Advanced configuration](https://learn.chatgpt.com/docs/config-file/config-advanced) | `CODEX_HOME`, its default location and project-local configuration |

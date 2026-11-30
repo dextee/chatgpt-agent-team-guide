@@ -2,6 +2,18 @@
 
 [Home](README.md) · [Reproduce checks](VALIDATION.md) · [Sources](SOURCES.md) · [Artwork](assets/README.md)
 
+## 30 November 2026
+
+Reviewed the public guide at `13906db` against OpenAI's current model cards, product guides and release notes. The four model choices and Standard price examples still match the sources. Three changes affect how readers can use the guide.
+
+| Finding | What changed |
+|---|---|
+| The quick start explained how to ask for a worker but missed a newer way to inspect its evidence. | Added the nested-thread navigation shipped in CLI 0.172.0 and repeated local role discovery with that release. [Setup](SETUP.md) · [Verification](VALIDATION.md) |
+| An API builder had to track down the beta opt-in and could miss a lower-cost route for work with a flexible deadline. | Added the native delegation settings, the moving-alias caveat and the conditions for discounted background requests. [Product guide](docs/product-surfaces.md) · [Cost guide](docs/cost-and-evaluation.md) |
+| A first-time visitor saw model names before making a decision of their own. | Moved a question from the original support example to the opening screen. Readers can now score eight decisions on GitHub, reveal the policy rationale and try the same inputs with two agents. [Take the challenge](examples/support-triage/challenge.md) |
+
+All external destinations in the starting guide were checked. LinkedIn declined the automated request with HTTP 999, so availability of the maintainer's LinkedIn profile remains unverified in this review. [Dated product sources](SOURCES.md)
+
 ## 20 November 2026
 
 Three AI reviewers divided the work across product documentation, runnable examples and the reader's path through the guide. A second pass checked the integrated instructions against OpenAI's documentation and the repository files. The revision started from `50972e0` on the default branch.

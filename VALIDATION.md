@@ -2,7 +2,17 @@
 
 [Home](README.md)
 
-## Current verification, 20 November 2026
+## 30 November 2026
+
+| Check | Observed result |
+|---|---|
+| Fresh Windows project, Codex CLI 0.172.0 | With an isolated client home and a trusted temporary Git project, the spawn tool listed zero guide roles before the install and all nine afterward. The dry run left the destination absent. All nine installed files matched the supplied files byte for byte. |
+| Reader exercise | The regression suite compares every ticket ID, priority, message, category and review decision on the challenge page to the original fixtures. The share card was visually checked against the two corresponding tickets. |
+| Reproducible checks | On Windows, all four installer tests and all thirteen validation regressions passed. The offline replay matched all eight recorded routes and rejected sixteen invalid variants. The repository validator checks the published costs, local links, nine roles, seventeen original illustrations, twenty-four tasks and twelve workflows. |
+
+The support answers come from the recorded October run. The November discovery check inspected the CLI's model-visible spawn tool. It made no inference or image API request. [Recorded output and replay](examples/support-triage/README.md) · [Audit and sources](AUDIT.md#30-november-2026)
+
+## 20 November 2026
 
 | Check | Observed result |
 |---|---|

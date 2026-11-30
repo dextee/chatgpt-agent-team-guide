@@ -4,7 +4,7 @@
 
 ## Choose a model
 
-For everyday work in this guide, start with **GPT-6.2 Sol at medium effort**. These are the author's starting choices. Try a familiar task, check the result and record how much editing it took. Model availability depends on your plan, client and workspace settings. Checked **2026-11-20**. [OpenAI model selection](https://learn.chatgpt.com/docs/model-selection)
+For everyday work in this guide, start with **GPT-6.2 Sol at medium effort**. These are the author's starting choices. Try a familiar task, check the result and record how much editing it took. Model availability depends on your plan, client and workspace settings. Checked **2026-11-30**. [OpenAI model selection](https://learn.chatgpt.com/docs/model-selection)
 
 | Model | When to try it | An acceptance check |
 |---|---|---|
@@ -17,7 +17,7 @@ Terra can inspect an image and describe an edit. The visual director uses a sepa
 
 ## API prices and reasoning settings
 
-Standard short-context text prices in USD per million tokens, checked **2026-11-20**. The linked model pages distinguish cache reads from writes. [OpenAI API model catalog and reasoning options](https://developers.openai.com/api/docs/models)
+Standard short-context text prices in USD per million tokens, checked **2026-11-30**. The linked model pages distinguish cache reads from writes. [OpenAI API model catalog and reasoning options](https://developers.openai.com/api/docs/models)
 
 | API model ID | Standard input / cached read / output, USD per 1M tokens | API reasoning levels |
 |---|---|---|

@@ -2,6 +2,8 @@
 
 [Guide home](../../README.md) · [Business guide](../../docs/business-guide.md)
 
+Want to try the routing decision before seeing the recorded answer? [Take the eight-ticket challenge](challenge.md).
+
 **Synthetic support triage, recorded on 11 October 2026.** One scoped subagent read eight invented requests and returned structured drafts. Expectations were saved before the run. The requested model was `gpt-6-luna` / high; the runtime did not expose a separate backend model identity. This is a teaching example, not a model benchmark or a customer system.
 
 <img src="../../assets/images/guide-business-example.png" alt="Synthetic support messages enter a classification desk, with one unclear request held for human clarification" width="900">

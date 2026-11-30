@@ -8,7 +8,7 @@ The useful comparison is the cost of reaching an acceptable result, including fa
 
 Suppose one successful text request uses **10,000 uncached input tokens and 2,000 billable output tokens**, with no tools, cache writes, long-context surcharge or other mode premium. Using the Standard rates linked in the [model guide](models-and-effort.md):
 
-Rates checked **2026-11-20**. The four rows use Standard short-context text rates. The linked model cards give the rates for cached reads, cache writes and longer requests. [Model cards and rates](models-and-effort.md).
+Rates checked **2026-11-30**. The four rows use Standard short-context text rates. The linked model cards give the rates for cached reads, cache writes and longer requests. [Model cards and rates](models-and-effort.md).
 
 | Model | Input calculation | Output calculation | Hypothetical total |
 |---|---|---|---|
@@ -18,6 +18,8 @@ Rates checked **2026-11-20**. The four rows use Standard short-context text rate
 | Astra | 10,000 / 1M × $8.00 | 2,000 / 1M × $40.00 | $0.160 |
 
 This is arithmetic, not a benchmark or a promise that models use identical tokens. Include all billed output, including reasoning where applicable, when using real usage reports. Image generation, search and other tools can add charges. Subscription allowance cannot be derived from this table.
+
+For work that can wait, OpenAI's Responses API offers discounted background windows in public beta for all four models in the table. An eligible Standard request gets 30% off model tokens with a two-hour window or 40% with an eight-hour window. Set `background=true`, select `service_tier="default"`, leave streaming off and set `background_options.completion_window` to `2h` or `8h`. The time target applies to the initial response after acceptance. Include each follow-up, tool charge and retry when pricing a completed workflow. [Background mode and completion windows](https://developers.openai.com/api/docs/guides/background)
 
 ## Run a small useful comparison
 
